@@ -2,32 +2,51 @@
 
 {
   environment.systemPackages = with pkgs; [
+{ pkgs, ... }:
+
+    # CLI tools
     wget
     curl
     git
     stow
-    lsd
-    nh
-    ollama
     tree
-    yazi
+
+    # Enhanced CLI / TUI
+    lsd
     htop
     btop
     cava
-    cbonsai
-    cmatrix
     fastfetch
+
+    # Terminal applications
+    yazi
     micro
     vim
     nano
-    vscode
+
+    # System / Nix tools
+    nh
+
+    # AI / local models
+    ollama
+
+    # Terminal emulator
     alacritty
+
+    # GUI applications
+    vscode
     firefox
     blender
     obsidian
-    steam
     discord
+
+    # Entertainment / misc
+    steam
     qbittorrent
+    cbonsai
+    cmatrix
+
+    # Fonts
     nerd-fonts.hack
   ];
 }
