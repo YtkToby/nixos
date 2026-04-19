@@ -1,0 +1,25 @@
+2026-04-17 10:37:31.406 [info] Started local extension host with pid 2616.
+2026-04-17 10:37:33.133 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-17 10:37:34.293 [info] [perf] Render performance baseline is 16ms
+2026-04-17 10:44:50.920 [error] [Extension Host] (node:2616) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-17 10:44:50.920 [error] [Extension Host] (node:2616) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-17 10:44:57.554 [error] Unable to resolve chat model with family selection: gpt-4o-mini: Error: Unable to resolve chat model with family selection: gpt-4o-mini
+	at _S.getChatModelFromFamily (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:3354)
+	at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+	at async e$.getChatEndpoint (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:13668)
+	at async E2.provideChatTitle (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:2381:57339)
+	at async jE.provideTitle (file:///nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:529:23784)
+	at async i.$provideChatTitle (file:///nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:529:22578)
+2026-04-17 10:45:00.635 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/NGNhZDlmZmQtNzI1NC00N2NmLTg4ZmMtYzJhNWNjMDQ0NzQ2. requestInProgress=false, pendingRequests=0
+2026-04-17 10:45:05.375 [error] Unable to resolve chat model with family selection: gpt-4o-mini: Error: Unable to resolve chat model with family selection: gpt-4o-mini
+	at _S.getChatModelFromFamily (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:3354)
+	at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+	at async e$.getChatEndpoint (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:13668)
+	at async E2.provideChatTitle (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:2381:57339)
+	at async jE.provideTitle (file:///nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:529:23784)
+	at async i.$provideChatTitle (file:///nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:529:22578)
+2026-04-17 10:45:09.532 [warning] [chat setup] Chat took too long to get ready. Please ensure you are signed in to GitHub and that the extension `GitHub.copilot-chat` is installed and enabled. Click restart to try again if this issue persists. {"agentActivated":true,"agentReady":true,"agentHasDefault":true,"agentDefaultIsCore":false,"agentHasContributedDefault":true,"agentContributedDefaultIsCore":false,"agentActivatedCount":18,"agentLocation":"panel","agentModeKind":"agent","languageModelReady":false,"languageModelCount":0,"languageModelDefaultCount":0,"languageModelHasRequestedModel":false,"toolsModelReady":true,"isRemote":false,"isAnonymous":false,"matchingWelcomeViewWhen":"noWelcomeView"}
+2026-04-17 10:59:29.187 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-04-17 10:59:29.188 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-04-17 10:59:29.188 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

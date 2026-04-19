@@ -1,0 +1,4 @@
+{
+  hostName = "nixos";
+  userName = "timo";
+}

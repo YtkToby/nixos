@@ -1,0 +1,47 @@
+{ config, pkgs, ... }:
+
+{
+  # Bootloader.
+  boot.loader.systemd-boot.enable = true;
+  boot.loader.efi.canTouchEfiVariables = true;
+
+  # Networking.
+  networking.hostName = "nixos";
+  networking.networkmanager.enable = true;
+
+  # Locale and time.
+  time.timeZone = "Europe/Samara";
+
+  i18n.defaultLocale = "en_US.UTF-8";
+
+  i18n.extraLocaleSettings = {
+    LC_ADDRESS = "ru_RU.UTF-8";
+    LC_IDENTIFICATION = "ru_RU.UTF-8";
+    LC_MEASUREMENT = "ru_RU.UTF-8";
+    LC_MONETARY = "ru_RU.UTF-8";
+    LC_NAME = "ru_RU.UTF-8";
+    LC_NUMERIC = "ru_RU.UTF-8";
+    LC_PAPER = "ru_RU.UTF-8";
+    LC_TELEPHONE = "ru_RU.UTF-8";
+    LC_TIME = "ru_RU.UTF-8";
+  };
+
+  # Users.
+  users.users.timo = {
+    isNormalUser = true;
+    description = "timo";
+    extraGroups = [ "networkmanager" "wheel" ];
+    packages = with pkgs; [];
+  };
+
+  # SSH.
+  services.openssh.enable = true;
+
+  # Nix settings.
+  nix.gc = {
+    automatic = true;
+    dates = "daily";
+    options = "--delete-generations 5";
+    persistent = true;
+  };
+}

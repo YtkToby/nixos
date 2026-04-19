@@ -1,0 +1,59 @@
+2026-04-17 09:14:16.938 [info] [main] Log level: Info
+2026-04-17 09:14:16.938 [info] [main] Validating found git in: "git"
+2026-04-17 09:14:16.938 [info] [main] Using git "2.53.0" from "git"
+2026-04-17 09:14:16.938 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-17 09:14:16.938 [info] > git rev-parse --show-toplevel [4ms]
+2026-04-17 09:14:16.956 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [21ms]
+2026-04-17 09:14:16.971 [info] [Model][openRepository] Opened repository (path): /home/timo/nixos
+2026-04-17 09:14:16.971 [info] [Model][openRepository] Opened repository (real path): /home/timo/nixos
+2026-04-17 09:14:16.971 [info] [Model][openRepository] Opened repository (kind): repository
+2026-04-17 09:14:16.976 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-17 09:14:16.986 [info] > git config --get commit.template [7ms]
+2026-04-17 09:14:16.996 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-04-17 09:14:17.000 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/timo/nixos/.git/refs/remotes/origin/main'
+2026-04-17 09:14:17.002 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2026-04-17 09:14:17.013 [info] > git status -z -uall [6ms]
+2026-04-17 09:14:17.015 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-04-17 09:14:17.040 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-04-17 09:14:17.046 [info] > git config --get commit.template [7ms]
+2026-04-17 09:14:17.052 [info] > git config --get --local branch.main.vscode-merge-base [8ms]
+2026-04-17 09:14:17.052 [warning] [Git][config] git config failed: Failed to execute git
+2026-04-17 09:14:17.057 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2026-04-17 09:14:17.061 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/timo/nixos/.git/refs/remotes/origin/main'
+2026-04-17 09:14:17.061 [info] > git reflog main --grep-reflog=branch: Created from *. [5ms]
+2026-04-17 09:14:17.065 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [1ms]
+2026-04-17 09:14:17.069 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2026-04-17 09:14:17.078 [info] > git status -z -uall [6ms]
+2026-04-17 09:14:17.078 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [9ms]
+2026-04-17 09:14:17.082 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-04-17 09:14:17.086 [info] > git config --add --local branch.main.vscode-merge-base origin/main [4ms]
+2026-04-17 09:14:17.096 [info] > git config --get commit.template [5ms]
+2026-04-17 09:14:17.098 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-04-17 09:14:17.100 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/timo/nixos/.git/refs/remotes/origin/main'
+2026-04-17 09:14:17.102 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2026-04-17 09:14:17.108 [info] > git status -z -uall [3ms]
+2026-04-17 09:14:17.110 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-17 09:14:17.119 [info] > git merge-base refs/heads/main refs/remotes/origin/main [4ms]
+2026-04-17 09:14:17.123 [info] > git merge-base refs/heads/main refs/remotes/origin/main [5ms]
+2026-04-17 09:14:17.127 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% 1f82c2d239e70c58f0685b4485b521a4cae89c14...refs/remotes/origin/main -- [5ms]
+2026-04-17 09:14:17.128 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% 1f82c2d239e70c58f0685b4485b521a4cae89c14...refs/remotes/origin/main -- [2ms]
+2026-04-17 09:14:17.489 [info] > git check-ignore -v -z --stdin [1ms]
+2026-04-17 09:14:18.179 [info] > git config --get commit.template [3ms]
+2026-04-17 09:14:18.180 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-17 09:14:18.182 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/timo/nixos/.git/refs/remotes/origin/main'
+2026-04-17 09:14:18.184 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2026-04-17 09:14:18.190 [info] > git status -z -uall [3ms]
+2026-04-17 09:14:18.193 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-04-17 09:14:58.165 [info] > git check-ignore -v -z --stdin [1ms]
+2026-04-17 09:14:58.174 [info] > git show --textconv :hardware-configuration.nix [3ms]
+2026-04-17 09:14:58.175 [info] > git ls-files --stage -- hardware-configuration.nix [2ms]
+2026-04-17 09:14:58.179 [info] > git cat-file -s 0d935e4327f4912a87d6495df0fa622374d0449c [1ms]
+2026-04-17 09:14:59.401 [info] > git check-ignore -v -z --stdin [3ms]
+2026-04-17 09:14:59.409 [info] > git show --textconv :flake.nix [3ms]
+2026-04-17 09:14:59.410 [info] > git ls-files --stage -- flake.nix [2ms]
+2026-04-17 09:14:59.414 [info] > git cat-file -s ef0f8ee19f865cc5e9c784207d59602c0028f093 [2ms]
+2026-04-17 09:15:00.772 [info] > git check-ignore -v -z --stdin [2ms]
+2026-04-17 09:15:00.780 [info] > git show --textconv :configuration.nix [4ms]
+2026-04-17 09:15:00.781 [info] > git ls-files --stage -- configuration.nix [2ms]
+2026-04-17 09:15:00.786 [info] > git cat-file -s 980849cfa1ce9f2672245e744ebc7da347bf0cb3 [2ms]
+2026-04-17 09:15:12.379 [info] > git blame --root --incremental 1f82c2d239e70c58f0685b4485b521a4cae89c14 -- configuration.nix [2ms]

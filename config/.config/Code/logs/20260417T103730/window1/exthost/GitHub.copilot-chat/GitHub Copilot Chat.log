@@ -1,0 +1,46 @@
+2026-04-17 10:44:51.559 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-17 10:44:51.559 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-17 10:44:51.559 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-17 10:44:51.559 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-17 10:44:51.575 [info] Logged in as YtkToby
+2026-04-17 10:44:51.579 [info] Using the Electron fetcher.
+2026-04-17 10:44:51.777 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-04-17 10:44:51.796 [info] Creating node-pty shim: source=/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/node_modules/node-pty/build/Release, dest=/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/node_modules/@github/copilot/sdk/prebuilds/linux-x64
+2026-04-17 10:44:51.796 [info] Creating ripgrep shim: source=/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2026-04-17 10:44:51.842 [info] Found 1 entries to copy: rg
+2026-04-17 10:44:51.843 [info] Found 1 entries to copy: pty.node
+2026-04-17 10:44:51.844 [info] [CopilotCLI] MCP server started. Lock file: /home/timo/.copilot/ide/18b76554-0b58-4005-91d9-0803525b3b4b.lock
+2026-04-17 10:44:51.844 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-sC4onr/mcp.sock#%2Fmcp
+2026-04-17 10:44:52.570 [info] [CopilotCLI] OpenTelemetry enabled: exporter=file, source=github.copilot
+2026-04-17 10:44:52.605 [info] Got Copilot token for YtkToby
+2026-04-17 10:44:52.605 [info] Copilot Chat: 0.43.0, VS Code: 1.115.0
+2026-04-17 10:44:52.615 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-17 10:44:52.616 [info] activationBlocker from 'languageModelAccess' took for 866ms
+2026-04-17 10:44:52.673 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-17 10:44:52.673 [info] copilot token sku: free_limited_copilot
+2026-04-17 10:44:52.673 [info] ConversationFeature: Activating contributions
+2026-04-17 10:44:52.673 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-17 10:44:52.684 [info] Registering default platform agent...
+2026-04-17 10:44:52.684 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-17 10:44:52.685 [info] [code-referencing] Public code references are enabled.
+2026-04-17 10:44:52.685 [info] activationBlocker from 'conversationFeature' took for 944ms
+2026-04-17 10:44:52.693 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-17 10:44:52.696 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-17 10:44:52.972 [error] Failed to fetch model list: 403
+2026-04-17 10:44:53.083 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-17 10:44:53.116 [info] Fetched model metadata in 1355ms d0bf31e7-b7da-466f-9517-a416f4d10a0c
+2026-04-17 10:44:53.320 [error] Error: Failed to fetch models (d0bf31e7-b7da-466f-9517-a416f4d10a0c): forbidden: access denied
+
+	at _S._fetchModels (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:4889)
+	at process.processTicksAndRejections (node:internal/process/task_queues:103:5): Failed to fetch models (d0bf31e7-b7da-466f-9517-a416f4d10a0c)
+2026-04-17 10:44:53.567 [error] [CopilotCLISession] Failed to fetch models: Error: 403 "forbidden: access denied\n"
+2026-04-17 10:44:57.551 [info] Fetched model metadata in 154ms e249f266-d665-4a57-afc0-bd52f9175e26
+2026-04-17 10:44:57.553 [error] Error: Failed to fetch models (e249f266-d665-4a57-afc0-bd52f9175e26): forbidden: access denied
+
+	at _S._fetchModels (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:4889)
+	at process.processTicksAndRejections (node:internal/process/task_queues:103:5): Failed to fetch models (e249f266-d665-4a57-afc0-bd52f9175e26)
+2026-04-17 10:45:05.373 [info] Fetched model metadata in 147ms 0c37a663-8680-474e-8bc1-6cb6528fae29
+2026-04-17 10:45:05.374 [error] Error: Failed to fetch models (0c37a663-8680-474e-8bc1-6cb6528fae29): forbidden: access denied
+
+	at _S._fetchModels (/home/timo/.vscode/extensions/github.copilot-chat-0.43.0/dist/extension.js:6667:4889)
+	at process.processTicksAndRejections (node:internal/process/task_queues:103:5): Failed to fetch models (0c37a663-8680-474e-8bc1-6cb6528fae29)

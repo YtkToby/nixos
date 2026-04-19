@@ -1,0 +1,10 @@
+2026-04-17 09:14:13.811 [info] Extension host with pid 13822 started
+2026-04-17 09:14:13.811 [info] Skipping acquiring lock for /home/timo/.config/Code/User/workspaceStorage/7712612cda2ed277ad7d6c5598f5bb5a.
+2026-04-17 09:14:13.861 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-04-17 09:14:13.888 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-04-17 09:14:13.943 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-04-17 09:14:13.948 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-17 09:14:14.007 [info] Eager extensions activated
+2026-04-17 09:14:14.021 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-17 09:14:14.024 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-17 09:14:16.828 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github

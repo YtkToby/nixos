@@ -1,0 +1,21 @@
+2026-04-17 10:59:23.856 [info] Started local extension host with pid 7426.
+2026-04-17 10:59:25.009 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-17 10:59:25.841 [error] [Extension Host] (node:7426) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-17 10:59:25.841 [error] [Extension Host] (node:7426) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-17 10:59:26.551 [info] [perf] Render performance baseline is 16ms
+2026-04-17 11:06:12.098 [error] AbstractContextKeyService has been disposed: Error: AbstractContextKeyService has been disposed
+    at Eki.contextMatchesRules (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1861:35698)
+    at a5.createActionGroups (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:852:134265)
+    at oxe.getActions (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:852:136755)
+    at or._updateToolbar (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:852:141569)
+    at eIe.value (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:852:141298)
+    at oIe._deliver (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:405:3066)
+    at oIe.fire (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:405:3385)
+    at oIe.resume (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:405:4674)
+    at vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:405:5031
+2026-04-17 11:13:09.382 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/MmI5NzE5ZjctOGM1YS00OWY0LTliZDItY2VkM2IyNjZmMmRk. requestInProgress=false, pendingRequests=0
+2026-04-17 11:19:12.784 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-17 11:20:59.706 [info] ChatService#cancelCurrentRequestForSession: No pending request was found for session vscode-chat-session://local/MmI5NzE5ZjctOGM1YS00OWY0LTliZDItY2VkM2IyNjZmMmRk. requestInProgress=false, pendingRequests=0
+2026-04-17 11:23:35.721 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-17 11:32:10.237 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

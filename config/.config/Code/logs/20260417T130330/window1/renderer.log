@@ -1,0 +1,21 @@
+2026-04-17 13:03:32.263 [error] Error: The editor could not be opened because the file was not found.
+    at E6.handleSetInputError (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:3754:92293)
+    at async E6.setInput (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:3754:91302)
+    at async sRe.doSetInput (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1189:33674)
+    at async sRe.doOpenEditor (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1189:31460)
+    at async sRe.openEditor (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1189:30408)
+    at async vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1301:31273
+2026-04-17 13:03:32.453 [info] Started local extension host with pid 2921.
+2026-04-17 13:03:34.550 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-17 13:03:35.257 [info] [perf] Render performance baseline is 21ms
+2026-04-17 13:03:35.535 [error] [Extension Host] (node:2921) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-04-17 13:03:35.535 [error] [Extension Host] (node:2921) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-04-17 13:03:36.573 [error] Error: The editor could not be opened because the file was not found.
+    at E6.handleSetInputError (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:3754:92293)
+    at async E6.setInput (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:3754:91302)
+    at async sRe.doSetInput (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1189:33674)
+    at async sRe.doOpenEditor (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1189:31460)
+    at async sRe.openEditor (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1189:30408)
+    at async vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:1301:31273
+2026-04-17 13:13:39.029 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

@@ -1,0 +1,482 @@
+2026-04-17 11:35:55.536 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-04-17 11:35:55.536 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-04-17 11:35:55.536 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-04-17 11:35:55.536 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-04-17 11:35:55.586 [info] Logged in as YtkToby
+2026-04-17 11:35:55.592 [info] Using the Electron fetcher.
+2026-04-17 11:35:55.732 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-04-17 11:35:55.817 [info] [CopilotCLI] Cleaned up 1 stale lock file(s).
+2026-04-17 11:35:55.818 [info] [CopilotCLI] MCP server started. Lock file: /home/timo/.copilot/ide/f74453d8-22af-4edd-b27b-1add33c08f6a.lock
+2026-04-17 11:35:55.818 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-PuzeWn/mcp.sock#%2Fmcp
+2026-04-17 11:35:56.545 [info] [CopilotCLI] OpenTelemetry enabled: exporter=file, source=github.copilot
+2026-04-17 11:35:56.568 [info] Got Copilot token for YtkToby
+2026-04-17 11:35:56.568 [info] Copilot Chat: 0.43.0, VS Code: 1.115.0
+2026-04-17 11:35:56.578 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-04-17 11:35:56.579 [info] activationBlocker from 'languageModelAccess' took for 880ms
+2026-04-17 11:35:56.684 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-17 11:35:56.684 [info] copilot token sku: free_limited_copilot
+2026-04-17 11:35:56.684 [info] ConversationFeature: Activating contributions
+2026-04-17 11:35:56.684 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-04-17 11:35:56.698 [info] Registering default platform agent...
+2026-04-17 11:35:56.699 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-17 11:35:56.699 [info] [code-referencing] Public code references are enabled.
+2026-04-17 11:35:56.700 [info] activationBlocker from 'conversationFeature' took for 1009ms
+2026-04-17 11:35:56.709 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-04-17 11:35:56.711 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-04-17 11:35:56.765 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-04-17 11:35:57.282 [info] Fetched model metadata in 1568ms 5c2a931b-c86e-4721-8db4-e24c6fdb74bc
+2026-04-17 11:35:57.409 [info] Latest entry: ccreq:latest.copilotmd
+2026-04-17 11:35:57.409 [info] ccreq:cfde53b1.copilotmd | markdown
+2026-04-17 11:36:07.176 [info] ccreq:a252d446.copilotmd | markdown
+2026-04-17 11:36:07.197 [info] ccreq:c4bfbf85.copilotmd | markdown
+2026-04-17 11:36:07.293 [warning] [relatedFiles] unknown language nix
+2026-04-17 11:36:08.073 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:08.074 [info] request done: requestId: [87095266-e4ab-4409-ae36-05fbb8d7d2f4] model deployment ID: []
+2026-04-17 11:36:08.209 [info] ccreq:ee3868a1.copilotmd | markdown
+2026-04-17 11:36:08.212 [info] ccreq:17af34a4.copilotmd | markdown
+2026-04-17 11:36:08.326 [info] ccreq:ba003bc9.copilotmd | success | nes-callisto-003 | 1037ms | [XtabProvider]
+2026-04-17 11:36:08.356 [info] ccreq:b00ace8b.copilotmd | markdown
+2026-04-17 11:36:08.361 [info] ccreq:239aefb3.copilotmd | markdown
+2026-04-17 11:36:08.694 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:08.695 [info] request done: requestId: [46760198-7963-4f64-b2c4-f691c085edf3] model deployment ID: []
+2026-04-17 11:36:08.697 [info] ccreq:3086f197.copilotmd | success | nes-callisto-003 | 237ms | [XtabProvider]
+2026-04-17 11:36:09.311 [info] ccreq:8a121f70.copilotmd | markdown
+2026-04-17 11:36:09.317 [info] ccreq:839f8494.copilotmd | markdown
+2026-04-17 11:36:09.408 [info] ccreq:750d47f3.copilotmd | markdown
+2026-04-17 11:36:09.414 [info] ccreq:a3800f16.copilotmd | markdown
+2026-04-17 11:36:09.726 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:09.727 [info] request done: requestId: [fe69d766-237d-4e02-8bba-0a64bfda4363] model deployment ID: []
+2026-04-17 11:36:09.728 [info] ccreq:884d0345.copilotmd | success | nes-callisto-003 | 216ms | [XtabProvider]
+2026-04-17 11:36:09.749 [info] ccreq:21955f5e.copilotmd | markdown
+2026-04-17 11:36:09.755 [info] ccreq:e98a9b2b.copilotmd | markdown
+2026-04-17 11:36:09.844 [info] ccreq:baa13a99.copilotmd | markdown
+2026-04-17 11:36:09.849 [info] ccreq:5e3d33ef.copilotmd | markdown
+2026-04-17 11:36:10.236 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:10.238 [info] request done: requestId: [27efeda2-3ea2-4e8c-b5ce-85676190f537] model deployment ID: []
+2026-04-17 11:36:10.238 [info] ccreq:bbfa43dd.copilotmd | success | nes-callisto-003 | 291ms | [XtabProvider]
+2026-04-17 11:36:10.547 [info] ccreq:0de1b17f.copilotmd | markdown
+2026-04-17 11:36:10.559 [info] ccreq:609e2dfb.copilotmd | markdown
+2026-04-17 11:36:10.753 [info] ccreq:e65c75b1.copilotmd | markdown
+2026-04-17 11:36:10.755 [info] ccreq:abb358f7.copilotmd | markdown
+2026-04-17 11:36:10.944 [info] ccreq:a2cab803.copilotmd | markdown
+2026-04-17 11:36:10.947 [info] ccreq:d6b8eb60.copilotmd | markdown
+2026-04-17 11:36:10.959 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:10.960 [info] request done: requestId: [fa4bf58d-69d6-4276-98ac-ca4d2a8dda0d] model deployment ID: []
+2026-04-17 11:36:10.961 [info] ccreq:b5c66b3a.copilotmd | success | nes-callisto-003 | 307ms | [XtabProvider]
+2026-04-17 11:36:11.263 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:11.264 [info] request done: requestId: [10cc2aef-acee-4762-8de0-8aaedf394dad] model deployment ID: []
+2026-04-17 11:36:11.265 [info] ccreq:d69c6e86.copilotmd | success | nes-callisto-003 | 201ms | [XtabProvider]
+2026-04-17 11:36:11.354 [info] ccreq:ebe5e1ce.copilotmd | markdown
+2026-04-17 11:36:11.355 [info] ccreq:93cef575.copilotmd | markdown
+2026-04-17 11:36:11.748 [info] ccreq:e7f27bfe.copilotmd | markdown
+2026-04-17 11:36:11.750 [info] ccreq:6c77d7cb.copilotmd | markdown
+2026-04-17 11:36:12.648 [info] ccreq:968031b5.copilotmd | markdown
+2026-04-17 11:36:12.655 [info] ccreq:22a26ce2.copilotmd | markdown
+2026-04-17 11:36:13.190 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:13.191 [info] request done: requestId: [681acf16-44c5-4676-93e7-2642b8edc411] model deployment ID: []
+2026-04-17 11:36:13.192 [info] ccreq:c057e46e.copilotmd | success | nes-callisto-003 | 441ms | [XtabProvider]
+2026-04-17 11:36:13.288 [info] ccreq:58f4de9f.copilotmd | markdown
+2026-04-17 11:36:13.295 [info] ccreq:468b8b0b.copilotmd | markdown
+2026-04-17 11:36:13.520 [info] ccreq:26782382.copilotmd | markdown
+2026-04-17 11:36:13.521 [info] ccreq:44651285.copilotmd | markdown
+2026-04-17 11:36:13.695 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:13.697 [info] request done: requestId: [154c5bbe-5e27-4d31-b142-a79e1b9f054b] model deployment ID: []
+2026-04-17 11:36:13.697 [info] ccreq:7dcf67b5.copilotmd | success | nes-callisto-003 | 305ms | [XtabProvider]
+2026-04-17 11:36:13.862 [info] ccreq:4eb695a3.copilotmd | markdown
+2026-04-17 11:36:13.864 [info] ccreq:6a8b441c.copilotmd | markdown
+2026-04-17 11:36:14.076 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:14.077 [info] request done: requestId: [ec47242c-03c5-450c-a917-07616d028b5a] model deployment ID: []
+2026-04-17 11:36:14.077 [info] ccreq:ed66701e.copilotmd | success | nes-callisto-003 | 276ms | [XtabProvider]
+2026-04-17 11:36:16.443 [info] ccreq:e3a976e7.copilotmd | markdown
+2026-04-17 11:36:16.450 [info] ccreq:46dfe6ac.copilotmd | markdown
+2026-04-17 11:36:16.731 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:36:16.732 [info] request done: requestId: [6d703079-067f-4a91-849e-28aae92f6108] model deployment ID: []
+2026-04-17 11:36:16.733 [info] ccreq:f547046a.copilotmd | success | nes-callisto-003 | 207ms | [XtabProvider]
+2026-04-17 11:36:18.154 [info] ccreq:038b3eb8.copilotmd | markdown
+2026-04-17 11:37:28.531 [info] ccreq:ea37e163.copilotmd | markdown
+2026-04-17 11:37:28.738 [info] [fetchCompletions] Request e141b4e8-6645-44cc-be09-5eff1091d425 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 203.7416649999941ms
+2026-04-17 11:37:28.834 [info] ccreq:01fc4d92.copilotmd | markdown
+2026-04-17 11:37:28.979 [info] ccreq:bd740774.copilotmd | markdown
+2026-04-17 11:37:29.398 [info] [fetchCompletions] Request 7c630c6b-021a-4e11-a66d-d86d10997618 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 223.81823400000576ms
+2026-04-17 11:37:29.723 [info] ccreq:97263db4.copilotmd | markdown
+2026-04-17 11:37:29.797 [info] ccreq:29f0d013.copilotmd | markdown
+2026-04-17 11:37:30.200 [info] [fetchCompletions] Request 75e137f4-9678-422c-a84b-2bc22e79b4ce at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 208.54486500000348ms
+2026-04-17 11:37:30.208 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:30.211 [info] ccreq:2b7c7bc7.copilotmd | markdown
+2026-04-17 11:37:30.909 [info] ccreq:cf0fc7d7.copilotmd | markdown
+2026-04-17 11:37:31.100 [info] [fetchCompletions] Request 9c037279-bbbe-493e-8b73-cc3dc8499d9b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 187.90213099999528ms
+2026-04-17 11:37:31.233 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:31.245 [info] ccreq:ec42ec56.copilotmd | markdown
+2026-04-17 11:37:31.431 [info] [fetchCompletions] Request a09a127f-34ce-4daa-9aed-7b82d83ff964 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 176.079482000001ms
+2026-04-17 11:37:31.928 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-04-17 11:37:33.937 [info] ccreq:7c1b9925.copilotmd | markdown
+2026-04-17 11:37:34.220 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:37:34.220 [info] request done: requestId: [add6d761-8169-4130-9c73-937542f6b767] model deployment ID: []
+2026-04-17 11:37:34.439 [info] ccreq:a1e953e0.copilotmd | success | nes-callisto-003 | 423ms | [XtabProvider]
+2026-04-17 11:37:34.590 [info] ccreq:3cee5c9e.copilotmd | markdown
+2026-04-17 11:37:34.779 [info] [fetchCompletions] Request 7fa3573f-337d-4486-ac68-c0d96550a1d9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 187.6845459999895ms
+2026-04-17 11:37:34.956 [info] ccreq:ecf0410e.copilotmd | markdown
+2026-04-17 11:37:35.293 [info] ccreq:5fbb3a04.copilotmd | markdown
+2026-04-17 11:37:35.294 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:35.379 [info] [fetchCompletions] Request 509c088a-c94d-47e0-87ae-84e52ff57d44 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 229.45770299999276ms
+2026-04-17 11:37:35.624 [error] [AsyncCompletionManager] [509c088a-c94d-47e0-87ae-84e52ff57d44] Request errored with [AbortError: The operation was aborted
+	at handleKnownInternalErrors (node:internal/webstreams/adapters:111:14)
+	at IncomingMessage.<anonymous> (node:internal/webstreams/adapters:476:13)
+	at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+	at IncomingMessage.<anonymous> (node:internal/streams/end-of-stream:61:21)
+	at IncomingMessage.<anonymous> (node:internal/util:575:20)
+	at IncomingMessage.onclose (node:internal/streams/end-of-stream:165:25)
+	at IncomingMessage.emit (node:events:519:28)
+	at emitCloseNT (node:internal/streams/destroy:148:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:88:21)] {
+  code: 'ABORT_ERR',
+  [cause]: [Error: Premature close
+  	at IncomingMessage.onclose (node:internal/streams/end-of-stream:166:30)
+  	at IncomingMessage.emit (node:events:519:28)
+  	at emitCloseNT (node:internal/streams/destroy:148:10)
+  	at process.processTicksAndRejections (node:internal/process/task_queues:88:21)] {
+    code: 'ERR_STREAM_PREMATURE_CLOSE'
+  }
+}
+2026-04-17 11:37:35.633 [info] ccreq:c7271556.copilotmd | markdown
+2026-04-17 11:37:35.913 [info] [fetchCompletions] Request 823b3e9b-4e4b-4d41-9ff3-c8525442cd59 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.6405010000017ms
+2026-04-17 11:37:36.436 [info] ccreq:9d0bdfac.copilotmd | markdown
+2026-04-17 11:37:36.445 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:37.033 [info] ccreq:9117907f.copilotmd | markdown
+2026-04-17 11:37:37.788 [info] ccreq:8614826b.copilotmd | markdown
+2026-04-17 11:37:37.958 [info] [fetchCompletions] Request 1f273dd6-d6b3-4bf7-9ea5-990f9a483548 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 178.46599399999832ms
+2026-04-17 11:37:37.961 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:38.017 [info] ccreq:00850731.copilotmd | markdown
+2026-04-17 11:37:38.697 [info] ccreq:69b2201f.copilotmd | markdown
+2026-04-17 11:37:38.893 [info] [fetchCompletions] Request ce068144-3164-4c6c-8618-6c42d41ef66d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 191.48932799999602ms
+2026-04-17 11:37:39.086 [info] ccreq:8f16153c.copilotmd | markdown
+2026-04-17 11:37:39.223 [info] ccreq:9461f03b.copilotmd | markdown
+2026-04-17 11:37:39.337 [info] [fetchCompletions] Request e66833e8-2507-4512-9f78-9f1592720046 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 181.57335500000045ms
+2026-04-17 11:37:39.401 [info] ccreq:d64362af.copilotmd | markdown
+2026-04-17 11:37:39.532 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:39.744 [info] [fetchCompletions] Request 79ad7eaf-1add-416f-9272-229f29fc3f41 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 209.12984899998992ms
+2026-04-17 11:37:39.758 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:39.760 [info] ccreq:cb8be96f.copilotmd | markdown
+2026-04-17 11:37:40.493 [info] ccreq:deaddc1a.copilotmd | markdown
+2026-04-17 11:37:40.840 [info] [fetchCompletions] Request 1b46c768-8294-48d9-bb89-a372265f416e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 352.1432310000091ms
+2026-04-17 11:37:41.360 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:41.362 [info] ccreq:74febe8e.copilotmd | markdown
+2026-04-17 11:37:41.810 [info] ccreq:a37aad90.copilotmd | markdown
+2026-04-17 11:37:41.984 [info] [fetchCompletions] Request 132757e8-f933-4a0b-a1bd-81d41b4e829b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 173.24397599999793ms
+2026-04-17 11:37:42.108 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:42.127 [info] ccreq:5fabec0f.copilotmd | markdown
+2026-04-17 11:37:42.346 [info] [fetchCompletions] Request f51bf2c6-09a6-4d08-8f97-36b736d0ba23 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 218.3040250000049ms
+2026-04-17 11:37:42.442 [info] ccreq:dbe36f7c.copilotmd | markdown
+2026-04-17 11:37:42.748 [info] [fetchCompletions] Request bef70dbd-9701-4eea-94d5-5b841aee89ad at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 200.41966500000854ms
+2026-04-17 11:37:42.813 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:42.819 [info] ccreq:3b422f0b.copilotmd | markdown
+2026-04-17 11:37:42.998 [info] [fetchCompletions] Request 2824a30a-9414-49cf-99a8-10cbcf749a47 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 171.322365ms
+2026-04-17 11:37:43.085 [info] [streamChoices] solution 0 returned. finish reason: [null]
+2026-04-17 11:37:43.160 [info] ccreq:f44dfed1.copilotmd | markdown
+2026-04-17 11:37:43.349 [info] [fetchCompletions] Request 797ef8f6-1033-46f3-a8f8-fa930e9faa49 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 188.1125890000112ms
+2026-04-17 11:37:43.826 [info] ccreq:2a18f733.copilotmd | markdown
+2026-04-17 11:37:43.948 [info] ccreq:b4b9aad6.copilotmd | markdown
+2026-04-17 11:37:44.088 [info] ccreq:87f6a7bd.copilotmd | markdown
+2026-04-17 11:37:44.188 [info] [fetchCompletions] Request 08731002-9c0e-41b6-951a-9c4181abccbd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 230.81737599999178ms
+2026-04-17 11:37:44.614 [info] [fetchCompletions] Request 3a53cdad-a27e-4766-b2ba-9283c0ecfe0d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 330.37839699999313ms
+2026-04-17 11:37:44.722 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:44.725 [info] ccreq:1e01835b.copilotmd | markdown
+2026-04-17 11:37:46.421 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:37:46.422 [info] request done: requestId: [2f5d0164-791d-4edb-9cc3-ad9fd262b593] model deployment ID: []
+2026-04-17 11:37:46.423 [info] ccreq:49399013.copilotmd | success | nes-callisto-003 | 255ms | [XtabProvider]
+2026-04-17 11:37:47.729 [info] ccreq:3b60a144.copilotmd | markdown
+2026-04-17 11:37:48.297 [info] ccreq:331c80ad.copilotmd | markdown
+2026-04-17 11:37:48.506 [info] [fetchCompletions] Request 799f50b6-29ea-44cb-b5ed-099e2d726be9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 204.11811900000612ms
+2026-04-17 11:37:48.613 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:37:48.616 [info] ccreq:02a1b4f9.copilotmd | markdown
+2026-04-17 11:41:07.121 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:41:07.123 [info] request done: requestId: [d237883b-3960-4d5b-9826-8c89d6039376] model deployment ID: []
+2026-04-17 11:41:07.124 [info] ccreq:ad0b3fae.copilotmd | success | gpt-4o-mini-2024-07-18 | 1775ms | [title]
+2026-04-17 11:41:08.091 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:41:08.093 [info] request done: requestId: [ce067c42-54d3-4424-a421-117027003a62] model deployment ID: []
+2026-04-17 11:41:08.094 [info] ccreq:93b735cb.copilotmd | success | gpt-4o-mini-2024-07-18 | 2737ms | [progressMessages]
+2026-04-17 11:41:08.105 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:41:08.106 [info] request done: requestId: [50994f69-7cd2-4000-b537-d456ef5eb127] model deployment ID: []
+2026-04-17 11:41:08.107 [info] ccreq:25a11e6d.copilotmd | success | gpt-4o-mini-2024-07-18 | 2752ms | [progressMessages]
+2026-04-17 11:41:12.028 [info] ccreq:b2b1735b.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6546ms | [panel/editAgent]
+2026-04-17 11:41:18.742 [info] ccreq:e15cc90c.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6560ms | [panel/editAgent]
+2026-04-17 11:41:19.417 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:41:19.418 [info] request done: requestId: [93859f55-8af4-451c-a288-d799b71acfa2] model deployment ID: []
+2026-04-17 11:41:19.419 [info] ccreq:af01290e.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1277ms | [copilotLanguageModelWrapper]
+2026-04-17 11:41:30.684 [info] ccreq:9de8544b.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 11863ms | [panel/editAgent]
+2026-04-17 11:41:31.684 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:41:31.685 [info] request done: requestId: [32052e0f-fd92-4c78-8d19-ca5f81e0e40d] model deployment ID: []
+2026-04-17 11:41:31.686 [info] ccreq:494c4189.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1120ms | [copilotLanguageModelWrapper]
+2026-04-17 11:41:33.917 [info] ccreq:308eaaa8.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3187ms | [panel/editAgent]
+2026-04-17 11:41:37.869 [info] ccreq:f1e2da25.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3883ms | [panel/editAgent]
+2026-04-17 11:41:37.877 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:41:38.532 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:41:38.533 [info] request done: requestId: [c001962d-ad6d-441d-99c7-9d6799bf8bfc] model deployment ID: []
+2026-04-17 11:41:38.533 [info] ccreq:6ffb2c15.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1317ms | [copilotLanguageModelWrapper]
+2026-04-17 11:42:06.818 [info] ccreq:1d26d90e.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 8829ms | [panel/editAgent]
+2026-04-17 11:42:07.411 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:42:07.414 [info] request done: requestId: [18e06622-2e6a-4471-8c67-31584bff399a] model deployment ID: []
+2026-04-17 11:42:07.415 [info] ccreq:20e6f8bc.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1376ms | [copilotLanguageModelWrapper]
+2026-04-17 11:42:16.602 [info] ccreq:a6c46c32.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 9719ms | [panel/editAgent]
+2026-04-17 11:42:16.989 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:42:16.991 [info] request done: requestId: [7a7815dc-57d0-4aac-a264-d0391618d13f] model deployment ID: []
+2026-04-17 11:42:16.991 [info] ccreq:a394f1c6.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1203ms | [copilotLanguageModelWrapper]
+2026-04-17 11:42:25.087 [info] ccreq:ecd17325.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 8439ms | [panel/editAgent]
+2026-04-17 11:42:28.017 [info] ccreq:12e1b09e.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 2892ms | [panel/editAgent]
+2026-04-17 11:42:28.031 [warning] Error compiling input schema for tool run_in_terminal: Error: strict mode: unknown keyword: "enumDescriptions"
+2026-04-17 11:42:28.431 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:42:28.432 [info] request done: requestId: [45c6999d-35c2-4f16-a340-980f839cc939] model deployment ID: []
+2026-04-17 11:42:28.433 [info] ccreq:411b310c.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1122ms | [copilotLanguageModelWrapper]
+2026-04-17 11:42:35.310 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:42:35.312 [info] request done: requestId: [f6a9ea44-07b3-492a-a1a4-0ccaacd0070e] model deployment ID: []
+2026-04-17 11:42:35.313 [info] ccreq:5fa28ba5.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1098ms | [copilotLanguageModelWrapper]
+2026-04-17 11:42:35.571 [info] ccreq:d0792ae6.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4788ms | [panel/editAgent]
+2026-04-17 11:42:35.584 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:43:22.066 [info] ccreq:785d6d8d.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 10821ms | [panel/editAgent]
+2026-04-17 11:43:22.935 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:43:22.937 [info] request done: requestId: [cad412bb-ae30-4287-ba91-410a75075fc9] model deployment ID: []
+2026-04-17 11:43:22.938 [info] ccreq:861d5264.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1532ms | [copilotLanguageModelWrapper]
+2026-04-17 11:43:29.666 [info] ccreq:ae8f761d.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 7484ms | [panel/editAgent]
+2026-04-17 11:43:30.219 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:43:30.220 [info] request done: requestId: [ec91222a-6c3b-4f12-9038-5868f8bb4989] model deployment ID: []
+2026-04-17 11:43:30.221 [info] ccreq:a1fa2e34.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1262ms | [copilotLanguageModelWrapper]
+2026-04-17 11:43:38.897 [info] ccreq:74f80f07.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 9165ms | [panel/editAgent]
+2026-04-17 11:43:41.997 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:43:41.999 [info] request done: requestId: [0aed6e57-287b-4ec3-8195-1524e106db63] model deployment ID: []
+2026-04-17 11:43:41.999 [info] ccreq:1e654f39.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1178ms | [copilotLanguageModelWrapper]
+2026-04-17 11:43:42.017 [info] ccreq:925c361d.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3011ms | [panel/editAgent]
+2026-04-17 11:43:42.024 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:44:34.562 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:44:34.563 [info] request done: requestId: [4f811e06-e520-48f1-b471-53dd9863fac8] model deployment ID: []
+2026-04-17 11:44:34.563 [info] ccreq:7c19c419.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1190ms | [copilotLanguageModelWrapper]
+2026-04-17 11:45:03.266 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:45:03.267 [info] request done: requestId: [759cacac-52e3-42b3-8163-67aea5702768] model deployment ID: []
+2026-04-17 11:45:03.268 [info] ccreq:ce725e66.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1154ms | [copilotLanguageModelWrapper]
+2026-04-17 11:45:04.666 [info] ccreq:84da0696.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 31064ms | [panel/editAgent]
+2026-04-17 11:45:08.596 [info] ccreq:2e73a70b.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3799ms | [panel/editAgent]
+2026-04-17 11:45:12.409 [info] ccreq:935b01c3.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3766ms | [panel/editAgent]
+2026-04-17 11:45:18.410 [info] ccreq:46010e55.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5938ms | [panel/editAgent]
+2026-04-17 11:45:18.853 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:45:18.855 [info] request done: requestId: [0aad43c6-50ae-4bb3-8382-bf20adbeecee] model deployment ID: []
+2026-04-17 11:45:18.855 [info] ccreq:fa1b873b.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1344ms | [copilotLanguageModelWrapper]
+2026-04-17 11:45:23.133 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:45:23.135 [info] request done: requestId: [0fde4f31-ec38-4f16-bbfe-d7bd0d12f7df] model deployment ID: []
+2026-04-17 11:45:23.135 [info] ccreq:f1e94213.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1167ms | [copilotLanguageModelWrapper]
+2026-04-17 11:45:24.709 [info] ccreq:f196199b.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6192ms | [panel/editAgent]
+2026-04-17 11:45:29.513 [info] ccreq:c4853762.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4743ms | [panel/editAgent]
+2026-04-17 11:45:33.861 [info] ccreq:712f851d.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4278ms | [panel/editAgent]
+2026-04-17 11:45:37.944 [info] ccreq:be2a84b9.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4034ms | [panel/editAgent]
+2026-04-17 11:45:42.105 [info] ccreq:7bbb6ed5.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4114ms | [panel/editAgent]
+2026-04-17 11:45:46.113 [info] ccreq:fe67b7e5.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3956ms | [panel/editAgent]
+2026-04-17 11:45:46.640 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:45:46.641 [info] request done: requestId: [e1e31418-8c0b-436f-a61b-80a76bcbe54f] model deployment ID: []
+2026-04-17 11:45:46.642 [info] ccreq:5e2631a0.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1275ms | [copilotLanguageModelWrapper]
+2026-04-17 11:45:50.968 [info] ccreq:69b1c140.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3324ms | [panel/editAgent]
+2026-04-17 11:45:50.973 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:45:52.267 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:45:52.268 [info] request done: requestId: [5be3d3cc-36b3-42a6-b36d-cb3872561191] model deployment ID: []
+2026-04-17 11:45:52.268 [info] ccreq:913afa42.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1163ms | [copilotLanguageModelWrapper]
+2026-04-17 11:46:37.075 [info] Fetched model metadata in 180ms 807e5875-36c9-4169-b58c-5ba3c128bf5d
+2026-04-17 11:46:37.077 [info] ccreq:7a1f2f35.copilotmd | markdown
+2026-04-17 11:46:44.231 [info] ccreq:d2901578.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6909ms | [panel/editAgent]
+2026-04-17 11:46:49.082 [info] ccreq:348e0cf4.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4788ms | [panel/editAgent]
+2026-04-17 11:46:53.193 [info] ccreq:adf4eefe.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4064ms | [panel/editAgent]
+2026-04-17 11:46:54.583 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:46:54.584 [info] request done: requestId: [26a30bf3-a2bd-403a-b009-6958314cc731] model deployment ID: []
+2026-04-17 11:46:54.585 [info] ccreq:f977a3b8.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1254ms | [copilotLanguageModelWrapper]
+2026-04-17 11:47:18.259 [info] ccreq:aa74d664.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4140ms | [panel/editAgent]
+2026-04-17 11:47:18.263 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:47:18.522 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:47:18.523 [info] request done: requestId: [8ae94f59-3281-418b-9711-64b12f4a71ee] model deployment ID: []
+2026-04-17 11:47:18.523 [info] ccreq:dcccbb68.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1203ms | [copilotLanguageModelWrapper]
+2026-04-17 11:48:40.163 [info] ccreq:a46915c2.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4883ms | [panel/editAgent]
+2026-04-17 11:48:40.181 [error] Error from tool read_file with args {"filePath":"/home/timo/nixosexp/modules/services.nix","startLine":1,"endLine":220}: cannot open file:///home/timo/nixosexp/modules/services.nix. Detail: Unable to read file '/home/timo/nixosexp/modules/services.nix' (Error: Unable to resolve nonexistent file '/home/timo/nixosexp/modules/services.nix'): CodeExpectedError: cannot open file:///home/timo/nixosexp/modules/services.nix. Detail: Unable to read file '/home/timo/nixosexp/modules/services.nix' (Error: Unable to resolve nonexistent file '/home/timo/nixosexp/modules/services.nix')
+    at RTe.$tryOpenDocument (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:967:10887)
+2026-04-17 11:48:43.444 [info] ccreq:faa389de.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3245ms | [panel/editAgent]
+2026-04-17 11:48:48.718 [info] ccreq:739d7f42.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5228ms | [panel/editAgent]
+2026-04-17 11:48:53.202 [info] ccreq:b0c80a8e.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4451ms | [panel/editAgent]
+2026-04-17 11:48:57.045 [info] ccreq:9e3f0d69.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3793ms | [panel/editAgent]
+2026-04-17 11:49:06.382 [info] ccreq:d862b64c.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 9284ms | [panel/editAgent]
+2026-04-17 11:49:07.344 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:49:07.345 [info] request done: requestId: [ed75fd38-813c-4c80-af0a-2a9c163d1a88] model deployment ID: []
+2026-04-17 11:49:07.346 [info] ccreq:6dc476d8.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1418ms | [copilotLanguageModelWrapper]
+2026-04-17 11:49:13.708 [info] ccreq:22f186a9.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4256ms | [panel/editAgent]
+2026-04-17 11:49:14.982 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:49:14.983 [info] request done: requestId: [a748b934-1473-42a6-b251-26a9eaecb5b3] model deployment ID: []
+2026-04-17 11:49:14.984 [info] ccreq:2aace3c5.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 2081ms | [copilotLanguageModelWrapper]
+2026-04-17 11:49:21.253 [info] ccreq:5d5ed4a5.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3263ms | [panel/editAgent]
+2026-04-17 11:49:22.608 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:49:22.609 [info] request done: requestId: [88a5fbdc-db48-450b-ab22-1040b4fcfd4f] model deployment ID: []
+2026-04-17 11:49:22.609 [info] ccreq:04fb2c6a.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1167ms | [copilotLanguageModelWrapper]
+2026-04-17 11:49:38.687 [info] ccreq:8d63285f.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4643ms | [panel/editAgent]
+2026-04-17 11:49:42.837 [info] ccreq:6cc34c84.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4111ms | [panel/editAgent]
+2026-04-17 11:49:47.925 [info] ccreq:e4e23085.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5034ms | [panel/editAgent]
+2026-04-17 11:49:48.228 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:49:48.229 [info] request done: requestId: [8be353d6-6fe4-4e07-b98d-9a8aa2a8cf05] model deployment ID: []
+2026-04-17 11:49:48.230 [info] ccreq:891ca74b.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1195ms | [copilotLanguageModelWrapper]
+2026-04-17 11:50:40.616 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:50:40.617 [info] request done: requestId: [f832e82f-edbe-49e8-a931-88b969c92d74] model deployment ID: []
+2026-04-17 11:50:40.618 [info] ccreq:5fce70af.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1158ms | [copilotLanguageModelWrapper]
+2026-04-17 11:50:49.233 [info] ccreq:35dbf393.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 12408ms | [panel/editAgent]
+2026-04-17 11:50:50.183 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:50:50.184 [info] request done: requestId: [10aeccdb-006f-45c3-8715-e6d08223737c] model deployment ID: []
+2026-04-17 11:50:50.184 [info] ccreq:350134ee.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1411ms | [copilotLanguageModelWrapper]
+2026-04-17 11:50:58.645 [info] ccreq:88308afc.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3605ms | [panel/editAgent]
+2026-04-17 11:50:59.666 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:50:59.667 [info] request done: requestId: [2c00079d-7f83-4c79-a374-c11794ccf74b] model deployment ID: []
+2026-04-17 11:50:59.669 [info] ccreq:99d12b50.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1182ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:00.087 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:00.088 [info] request done: requestId: [f37e44f8-a701-4cf4-ac73-290fda147b21] model deployment ID: []
+2026-04-17 11:51:00.088 [info] ccreq:6788cc90.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1368ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:04.671 [info] ccreq:ec0d6f9b.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3892ms | [panel/editAgent]
+2026-04-17 11:51:05.963 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:05.964 [info] request done: requestId: [72a84432-491e-4e78-9e41-8433dee7fcfc] model deployment ID: []
+2026-04-17 11:51:05.965 [info] ccreq:3a28f928.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1829ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:06.152 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:06.154 [info] request done: requestId: [d1c97daa-84dd-4e63-aedc-2c0258bd105d] model deployment ID: []
+2026-04-17 11:51:06.154 [info] ccreq:ab611b22.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1387ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:16.933 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:16.934 [info] request done: requestId: [6fa5337b-3d08-4d7b-aec4-0dd46499e843] model deployment ID: []
+2026-04-17 11:51:16.935 [info] ccreq:85af9acd.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1178ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:20.948 [info] ccreq:561233be.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 8637ms | [panel/editAgent]
+2026-04-17 11:51:21.196 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:21.198 [info] request done: requestId: [d90aeeac-bfae-414c-b901-6aadc3ea3687] model deployment ID: []
+2026-04-17 11:51:21.198 [info] ccreq:65d5453c.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1382ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:25.097 [info] ccreq:34dc50b0.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4086ms | [panel/editAgent]
+2026-04-17 11:51:29.793 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:29.794 [info] request done: requestId: [08c8ef01-4d46-4e4b-8a0e-fb3041517704] model deployment ID: []
+2026-04-17 11:51:29.794 [info] ccreq:ef1f2d4e.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1135ms | [copilotLanguageModelWrapper]
+2026-04-17 11:51:31.014 [info] ccreq:29877482.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5804ms | [panel/editAgent]
+2026-04-17 11:51:33.827 [info] ccreq:c16ed155.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 2745ms | [panel/editAgent]
+2026-04-17 11:51:33.835 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:51:34.401 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:51:34.402 [info] request done: requestId: [1005f96b-a819-4a73-ab7a-7c9b41d8e4a6] model deployment ID: []
+2026-04-17 11:51:34.402 [info] ccreq:19f7266f.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1297ms | [copilotLanguageModelWrapper]
+2026-04-17 11:52:02.130 [info] ccreq:33e228d3.copilotmd | markdown
+2026-04-17 11:52:02.565 [info] [fetchCompletions] Request d5c4eb52-d712-470d-9212-a763cc6efee9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 434.2819769999478ms
+2026-04-17 11:52:02.567 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:52:02.622 [info] ccreq:75d81aeb.copilotmd | markdown
+2026-04-17 11:52:03.233 [info] ccreq:6e2f7b67.copilotmd | markdown
+2026-04-17 11:52:03.473 [info] [fetchCompletions] Request 2d522f9b-16ce-4e25-8061-21a0994d3743 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 236.18626099999528ms
+2026-04-17 11:52:03.546 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:52:03.549 [info] ccreq:48e850d3.copilotmd | markdown
+2026-04-17 11:52:36.340 [info] ccreq:63b50c8a.copilotmd | markdown
+2026-04-17 11:52:36.583 [info] [fetchCompletions] Request e26ccf45-5b08-4433-81a4-da43e1367518 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.62644999998156ms
+2026-04-17 11:52:36.586 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:52:36.634 [info] ccreq:59ac0c55.copilotmd | markdown
+2026-04-17 11:52:39.748 [info] ccreq:5f3fe0a6.copilotmd | markdown
+2026-04-17 11:54:27.231 [info] ccreq:c0c72ef6.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5425ms | [panel/editAgent]
+2026-04-17 11:54:31.308 [info] ccreq:b3a80d0e.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3969ms | [panel/editAgent]
+2026-04-17 11:54:36.433 [info] ccreq:e885505a.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5058ms | [panel/editAgent]
+2026-04-17 11:54:41.784 [info] ccreq:5e408414.copilotmd | markdown
+2026-04-17 11:54:42.128 [info] ccreq:97dde77e.copilotmd | markdown
+2026-04-17 11:54:42.366 [info] [fetchCompletions] Request ed49f285-8e75-411c-a295-866dcfdfcbfb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 235.54461099999025ms
+2026-04-17 11:54:42.448 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:54:42.450 [info] ccreq:e1a0a8d8.copilotmd | markdown
+2026-04-17 11:54:45.268 [info] ccreq:d00c7fc7.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 8713ms | [panel/editAgent]
+2026-04-17 11:54:46.415 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:54:46.416 [info] request done: requestId: [801d412c-4b48-4783-8ce6-d2867ab4044c] model deployment ID: []
+2026-04-17 11:54:46.416 [info] ccreq:870d0a83.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1307ms | [copilotLanguageModelWrapper]
+2026-04-17 11:54:48.621 [info] ccreq:4425799f.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3302ms | [panel/editAgent]
+2026-04-17 11:54:51.594 [info] ccreq:6737cef6.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 2921ms | [panel/editAgent]
+2026-04-17 11:54:51.599 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:54:52.166 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:54:52.168 [info] request done: requestId: [d1e01258-7354-41c0-bede-3e5482261115] model deployment ID: []
+2026-04-17 11:54:52.169 [info] ccreq:823e26de.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1381ms | [copilotLanguageModelWrapper]
+2026-04-17 11:55:12.583 [info] ccreq:29c18bde.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6636ms | [panel/editAgent]
+2026-04-17 11:55:13.078 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:55:13.080 [info] request done: requestId: [2f4803a0-9400-4b46-91de-e3eb6d31843e] model deployment ID: []
+2026-04-17 11:55:13.081 [info] ccreq:3faa0693.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1219ms | [copilotLanguageModelWrapper]
+2026-04-17 11:55:17.297 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:55:17.299 [info] request done: requestId: [c500131a-a366-4f06-a7b9-790e2a57e447] model deployment ID: []
+2026-04-17 11:55:17.299 [info] ccreq:96d27fc8.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1150ms | [copilotLanguageModelWrapper]
+2026-04-17 11:55:25.823 [info] ccreq:5b3c3f57.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3097ms | [panel/editAgent]
+2026-04-17 11:55:32.395 [info] ccreq:e80e1034.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6495ms | [panel/editAgent]
+2026-04-17 11:55:32.746 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:55:32.747 [info] request done: requestId: [ed1e6e2f-354c-4433-b848-b4d15e7a0dc4] model deployment ID: []
+2026-04-17 11:55:32.748 [info] ccreq:63b41530.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1182ms | [copilotLanguageModelWrapper]
+2026-04-17 11:55:36.275 [info] ccreq:c2195c53.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3820ms | [panel/editAgent]
+2026-04-17 11:55:40.428 [info] ccreq:136f7a4e.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4074ms | [panel/editAgent]
+2026-04-17 11:55:45.084 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:55:45.086 [info] request done: requestId: [1f5d018e-6329-4e8c-b758-0100a749d92b] model deployment ID: []
+2026-04-17 11:55:45.088 [info] ccreq:91e75dc8.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 960ms | [copilotLanguageModelWrapper]
+2026-04-17 11:55:45.765 [info] ccreq:d1b25cc7.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5075ms | [panel/editAgent]
+2026-04-17 11:55:46.969 [info] ccreq:e3853b16.copilotmd | markdown
+2026-04-17 11:55:47.190 [info] [fetchCompletions] Request fcd74921-8a9c-41aa-84de-1e9653f801c4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 220.5934919998981ms
+2026-04-17 11:55:47.304 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:55:47.314 [info] ccreq:64d7359d.copilotmd | markdown
+2026-04-17 11:55:47.543 [info] [fetchCompletions] Request 7099e6ac-c1b9-4d1c-b101-b888bb59c23d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 213.4961389999371ms
+2026-04-17 11:55:47.545 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:55:47.807 [info] ccreq:ccee437f.copilotmd | markdown
+2026-04-17 11:55:48.074 [info] [fetchCompletions] Request f2b55a9c-8058-4072-b5f3-4d18f35190e9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 266.86033300007693ms
+2026-04-17 11:55:48.135 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:55:48.140 [info] ccreq:5a55cdce.copilotmd | markdown
+2026-04-17 11:55:48.209 [info] ccreq:272dcd7d.copilotmd | markdown
+2026-04-17 11:55:48.214 [info] ccreq:467fb0fd.copilotmd | markdown
+2026-04-17 11:55:48.316 [info] ccreq:9cc9a58d.copilotmd | markdown
+2026-04-17 11:55:48.481 [info] ccreq:9095e2ac.copilotmd | markdown
+2026-04-17 11:55:48.524 [info] [fetchCompletions] Request 8f8aaaf7-48c1-4602-acd8-a19855ccdaa8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 205.304286000086ms
+2026-04-17 11:55:48.625 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:55:48.675 [info] ccreq:ac7134e4.copilotmd | markdown
+2026-04-17 11:55:48.716 [info] ccreq:7a8c2ff3.copilotmd | markdown
+2026-04-17 11:55:48.888 [info] [fetchCompletions] Request 7d3685af-9bd7-4324-a474-0a69aae1f5d0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 202.73759600007907ms
+2026-04-17 11:55:48.951 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:55:49.134 [info] [fetchCompletions] Request 6add7c27-d997-4941-bd49-b274eeb663aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 220.74414000008255ms
+2026-04-17 11:55:49.139 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2026-04-17 11:55:49.189 [info] ccreq:ba3578c0.copilotmd | markdown
+2026-04-17 11:55:49.492 [info] ccreq:fbd09d74.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3657ms | [panel/editAgent]
+2026-04-17 11:55:50.507 [info] ccreq:909905f7.copilotmd | markdown
+2026-04-17 11:55:51.197 [info] ccreq:2b729edd.copilotmd | markdown
+2026-04-17 11:55:53.574 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:55:53.574 [info] request done: requestId: [c6773345-1dcb-4ea7-849b-5e7e2e4b8e21] model deployment ID: []
+2026-04-17 11:55:53.575 [info] ccreq:5ef1e60b.copilotmd | success | nes-callisto-003 | 278ms | [XtabProvider]
+2026-04-17 11:55:54.008 [info] ccreq:ae8ea4fc.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4392ms | [panel/editAgent]
+2026-04-17 11:55:54.199 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:55:54.200 [info] request done: requestId: [1f3b4134-873f-4464-9c87-6edc7c80854a] model deployment ID: []
+2026-04-17 11:55:54.201 [info] ccreq:87a326ba.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1151ms | [copilotLanguageModelWrapper]
+2026-04-17 11:55:57.767 [info] ccreq:96948b0c.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3648ms | [panel/editAgent]
+2026-04-17 11:55:58.467 [info] ccreq:64e5608b.copilotmd | markdown
+2026-04-17 11:56:00.771 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:56:00.773 [info] request done: requestId: [19527dae-cb17-4b3b-86e6-c32f9eda0ddd] model deployment ID: []
+2026-04-17 11:56:00.773 [info] ccreq:59a64ba4.copilotmd | success | nes-callisto-003 | 208ms | [XtabProvider]
+2026-04-17 11:56:02.230 [info] ccreq:2008de44.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4393ms | [panel/editAgent]
+2026-04-17 11:56:02.238 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-04-17 11:56:02.844 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:56:02.845 [info] request done: requestId: [22ade716-18ff-4ea7-9c01-6cf2768011b7] model deployment ID: []
+2026-04-17 11:56:02.845 [info] ccreq:442803c7.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1357ms | [copilotLanguageModelWrapper]
+2026-04-17 11:56:19.984 [info] ccreq:43386104.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5522ms | [panel/editAgent]
+2026-04-17 11:56:26.975 [info] ccreq:daded0f0.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 6340ms | [panel/editAgent]
+2026-04-17 11:56:31.740 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:56:31.742 [info] request done: requestId: [f7b1814a-af89-48d4-a05a-408ad4648417] model deployment ID: []
+2026-04-17 11:56:31.742 [info] ccreq:1aeb2990.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1195ms | [copilotLanguageModelWrapper]
+2026-04-17 11:56:32.472 [info] ccreq:5d9d2a7c.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 2967ms | [panel/editAgent]
+2026-04-17 11:56:40.030 [info] ccreq:84fd7e2f.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 7495ms | [panel/editAgent]
+2026-04-17 11:56:40.225 [info] Fetched model metadata in 187ms a2629e00-1697-4456-860c-6c62a5308b36
+2026-04-17 11:56:40.227 [info] ccreq:ed1328cc.copilotmd | markdown
+2026-04-17 11:56:49.774 [info] ccreq:2cbb4d80.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4275ms | [panel/editAgent]
+2026-04-17 11:56:49.799 [error] Error from tool read_file with args {"filePath":"/home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt","startLine":1,"endLine":200}: cannot open file:///home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt. Detail: Unable to read file '/home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt' (Error: Unable to resolve nonexistent file '/home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt'): CodeExpectedError: cannot open file:///home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt. Detail: Unable to read file '/home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt' (Error: Unable to resolve nonexistent file '/home/timo/.config/Code/User/workspaceStorage/454bcd912b3220a89975f569a02a5cc5/GitHub.copilot-chat/chat-session-resources/53ccf4a2-8421-40d7-8b84-1e546237aa4e/call_QPUgZQEuBMIG3LGbFcp0ueu__vscode-1776411354385/content.txt')
+    at RTe.$tryOpenDocument (vscode-file://vscode-app/nix/store/a519p3wlmvdxq0cl4y7yyazqp59s8vyi-vscode-1.115.0/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:967:10887)
+2026-04-17 11:56:55.087 [info] ccreq:6d4dd945.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 5240ms | [panel/editAgent]
+2026-04-17 11:57:00.972 [info] Logged in as YtkToby
+2026-04-17 11:57:01.649 [info] Got Copilot token for YtkToby
+2026-04-17 11:57:01.649 [info] Copilot Chat: 0.43.0, VS Code: 1.115.0
+2026-04-17 11:57:01.672 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-04-17 11:57:01.672 [info] copilot token sku: free_limited_copilot
+2026-04-17 11:57:01.672 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-04-17 11:57:01.672 [info] [code-referencing] Public code references are enabled.
+2026-04-17 11:57:02.003 [info] Fetched model metadata in 332ms 1a3d6ce0-9314-43b2-93bc-f5e075d1a024
+2026-04-17 11:57:02.004 [info] ccreq:86111aeb.copilotmd | markdown
+2026-04-17 11:57:05.247 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:57:05.248 [info] request done: requestId: [33117a08-40de-4289-867c-40396ec33289] model deployment ID: []
+2026-04-17 11:57:05.249 [info] ccreq:eb4901a2.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1316ms | [copilotLanguageModelWrapper]
+2026-04-17 11:57:05.845 [info] ccreq:54416fb1.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 4881ms | [panel/editAgent]
+2026-04-17 11:57:07.604 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:57:07.605 [info] request done: requestId: [65a50275-a704-4682-884f-37837178ee85] model deployment ID: []
+2026-04-17 11:57:07.606 [info] ccreq:0815bd9c.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1513ms | [copilotLanguageModelWrapper]
+2026-04-17 11:57:16.436 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:57:16.437 [info] request done: requestId: [a644e783-7ee0-4a29-86be-b0a4bbd2070b] model deployment ID: []
+2026-04-17 11:57:16.438 [info] ccreq:225eb99c.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1196ms | [copilotLanguageModelWrapper]
+2026-04-17 11:57:24.486 [info] ccreq:98e2c22a.copilotmd | success | oswe-vscode-prime -> capi-noe-ptuc-h200-oswe-vscode-prime | 3020ms | [panel/editAgent]
+2026-04-17 11:57:26.877 [info] message 0 returned. finish reason: [stop]
+2026-04-17 11:57:26.879 [info] request done: requestId: [bbf432d8-43c5-4928-82cb-ccfb467c70c3] model deployment ID: []
+2026-04-17 11:57:26.879 [info] ccreq:1d7e4e3a.copilotmd | success | gpt-4o-mini -> gpt-4o-mini-2024-07-18 | 1199ms | [copilotLanguageModelWrapper]

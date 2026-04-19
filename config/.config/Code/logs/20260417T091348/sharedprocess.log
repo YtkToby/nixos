@@ -1,0 +1,3 @@
+2026-04-17 09:13:50.296 [info] Started initializing default profile extensions in extensions installation folder. file:///home/timo/.vscode/extensions
+2026-04-17 09:13:50.396 [warning] Failed to create default profile extensions manifest in extensions installation folder. file:///home/timo/.vscode/extensions Unable to create file 'vscode-userdata:/home/timo/.vscode/extensions/extensions.json' that already exists when overwrite flag is not set
+2026-04-17 09:13:50.397 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/timo/.vscode/extensions
