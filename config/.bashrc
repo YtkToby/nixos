@@ -23,7 +23,7 @@ git_branch() {
 }
 
 # Prompt with full path
-PS1="${GREEN}\u${WHITE}@${CYAN}\h${RESET}:${WHITE}\w${RESET}${GREEN}\$(git_branch)${RESET}${GREEN}❯${RESET} "
+#PS1="${GREEN}\u${WHITE}@${CYAN}\h${RESET}:${WHITE}\w${RESET}${GREEN}\$(git_branch)${RESET}${GREEN}❯${RESET} "
 
 # History
 HISTSIZE=10000

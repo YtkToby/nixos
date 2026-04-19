@@ -37,7 +37,6 @@ config-notification {
     position x=1280 y=0
 }
 
-
 gestures {
     hot-corners {
         off
@@ -172,6 +171,7 @@ layout {
     struts {
     }
 }
+
 layer-rule {
     match namespace="^quickshell$"
     place-within-backdrop true

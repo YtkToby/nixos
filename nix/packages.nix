@@ -14,8 +14,10 @@
     lsd
     htop
     btop
+    nvtopPackages.nvidia
     cava
     fastfetch
+    mc
 
     # Terminal applications
     yazi
@@ -25,6 +27,7 @@
 
     # System / Nix tools
     nh
+    xwayland-satellite
 
     # AI / local models
     ollama
@@ -47,5 +50,17 @@
 
     # Fonts
     nerd-fonts.hack
+    
   ];
+
+  services = {
+
+    ollama = {
+      enable = true;
+    };
+
+    openssh.enable = true;
+
+    flatpak.enable = true;
+  };
 }

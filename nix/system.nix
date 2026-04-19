@@ -29,15 +29,8 @@
     clean = {
       enable = true;
       dates = "dayly";
-      extraArgs = "--keep 6";
+      extraArgs = "--keep 5";
     };
-
-    flake = "/home/timo/nixosexp/";
-  };
-
-  services.xserver.xkb = {
-    layout = "us, ru";
-    variant = "";
   };
 
   users.users.timo = {
@@ -47,10 +40,17 @@
     packages = with pkgs; [];
   };
 
-  services.flatpak.enable = true;
-
+  services.xserver = {
+    xkb = {
+      layout = "us, ru";
+      variant = "";
+    };
+    enable = true;
+    displayManager.startx.enable = false;
+  };
+  programs.xwayland.enable = true;
+  
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
-  services.openssh.enable = true;
   system.stateVersion = "25.11";
 }

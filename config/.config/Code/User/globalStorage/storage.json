@@ -1,7 +1,7 @@
 {
     "telemetry.sqmId": "",
     "telemetry.machineId": "7dab607ce56fb8ed7176b70964a76451049fa89c5681e9ce0107d420c3286eb3",
-    "telemetry.devDeviceId": "a15d5644-7145-4314-8702-81e9a3a74ed7",
+    "telemetry.devDeviceId": "7d1845f4-4d4d-49f9-8f6f-113e25fab320",
     "backupWorkspaces": {
         "workspaces": [],
         "folders": [
@@ -78,6 +78,14 @@
                     "auxiliaryBarVisible": true
                 },
                 "d0eeccbb6ca26c524a07202b47c99536": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "16c4b6f81f7399ead6302f2c3568fb93": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "33e5237a8c6c836f0e121a6ab73e176f": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": true
                 }

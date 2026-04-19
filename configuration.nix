@@ -8,6 +8,4 @@
     ./nix/nvidia.nix
     /etc/nixos/hardware-configuration.nix
   ];
-
-
 }
