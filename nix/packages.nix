@@ -9,33 +9,25 @@
     lsd
     nh
     ollama
-
     tree
+    yazi
     htop
     btop
     cava
     cbonsai
+    cmatrix
     fastfetch
-
     micro
     vim
     nano
-    
     vscode
-
-    # kitty
     alacritty
-
     firefox
-    # chomium
-
     blender
-    
     obsidian
-
     steam
     discord
-
     qbittorrent
+    nerd-fonts.hack
   ];
 }

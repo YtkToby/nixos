@@ -47,6 +47,8 @@
     packages = with pkgs; [];
   };
 
+  services.flatpak.enable = true;
+
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   services.openssh.enable = true;

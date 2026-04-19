@@ -6,7 +6,7 @@
         "workspaces": [],
         "folders": [
             {
-                "folderUri": "file:///home/timo/nixosexp"
+                "folderUri": "file:///home/timo"
             }
         ],
         "emptyWindows": []
@@ -15,9 +15,12 @@
     "profileAssociations": {
         "workspaces": {
             "file:///home/timo/nixos": "__default__profile__",
-            "file:///home/timo/nixosexp": "__default__profile__"
+            "file:///home/timo/nixosexp": "__default__profile__",
+            "file:///home/timo": "__default__profile__"
         },
-        "emptyWindows": {}
+        "emptyWindows": {
+            "1776577517038": "__default__profile__"
+        }
     },
     "theme": "vs-dark",
     "themeBackground": "#121314",
@@ -43,21 +46,21 @@
             "editorPartMinWidth": 220,
             "titleBarHeight": 35,
             "activityBarWidth": 48,
-            "sideBarWidth": 238,
-            "auxiliaryBarWidth": 238,
+            "sideBarWidth": 239,
+            "auxiliaryBarWidth": 239,
             "statusBarHeight": 22,
             "windowBorder": false
         }
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/timo/nixosexp",
-            "backupPath": "/home/timo/.config/Code/Backups/a0b01179e672dcf87e6eb24f84fb5bc0",
+            "folder": "file:///home/timo",
+            "backupPath": "/home/timo/.config/Code/Backups/084ea04d188d3c04d64b105f9ca72c2d",
             "uiState": {
                 "mode": 1,
                 "x": 0,
                 "y": 0,
-                "width": 1912,
+                "width": 954,
                 "height": 1028
             }
         },
@@ -65,14 +68,18 @@
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 238,
-            "auxiliaryBarWidth": 238,
+            "sideBarWidth": 239,
+            "auxiliaryBarWidth": 239,
             "workspaces": {
                 "7712612cda2ed277ad7d6c5598f5bb5a": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": true
                 },
                 "454bcd912b3220a89975f569a02a5cc5": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "d0eeccbb6ca26c524a07202b47c99536": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": true
                 }
