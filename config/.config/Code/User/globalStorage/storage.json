@@ -6,7 +6,7 @@
         "workspaces": [],
         "folders": [
             {
-                "folderUri": "file:///home/timo"
+                "folderUri": "file:///home/timo/nixos"
             }
         ],
         "emptyWindows": []
@@ -18,9 +18,7 @@
             "file:///home/timo/nixosexp": "__default__profile__",
             "file:///home/timo": "__default__profile__"
         },
-        "emptyWindows": {
-            "1776577517038": "__default__profile__"
-        }
+        "emptyWindows": {}
     },
     "theme": "vs-dark",
     "themeBackground": "#121314",
@@ -46,21 +44,21 @@
             "editorPartMinWidth": 220,
             "titleBarHeight": 35,
             "activityBarWidth": 48,
-            "sideBarWidth": 239,
-            "auxiliaryBarWidth": 239,
+            "sideBarWidth": 238,
+            "auxiliaryBarWidth": 238,
             "statusBarHeight": 22,
             "windowBorder": false
         }
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/timo",
-            "backupPath": "/home/timo/.config/Code/Backups/084ea04d188d3c04d64b105f9ca72c2d",
+            "folder": "file:///home/timo/nixos",
+            "backupPath": "/home/timo/.config/Code/Backups/5b7aed0fdb26606bcedbe14094434c3f",
             "uiState": {
                 "mode": 1,
                 "x": 0,
                 "y": 0,
-                "width": 954,
+                "width": 1912,
                 "height": 1028
             }
         },
@@ -68,8 +66,8 @@
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 239,
-            "auxiliaryBarWidth": 239,
+            "sideBarWidth": 238,
+            "auxiliaryBarWidth": 238,
             "workspaces": {
                 "7712612cda2ed277ad7d6c5598f5bb5a": {
                     "sideBarVisible": true,
