@@ -2,7 +2,6 @@
 
 {
   environment.systemPackages = with pkgs; [
-{ pkgs, ... }:
 
     # CLI tools
     wget
